@@ -1,9 +1,5 @@
 # <img src="assets/icons/icon-128.png" alt="YouTube Music for AOTY icon" width="36" align="center" /> YouTube Music for AOTY
 
-[![Firefox Add-ons](https://img.shields.io/amo/v/aoty-ytpill?label=Firefox%20Add-ons&logo=firefox-browser&color=FF7139)](https://addons.mozilla.org/en-US/firefox/addon/aoty-ytpill/)
-[![Firefox for Android](https://img.shields.io/badge/Android-Firefox%20142%2B-3DDC84?logo=android&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/aoty-ytpill/)
-[![GitHub release](https://img.shields.io/github/v/release/tanaybhomia/YtPill?color=blue)](https://github.com/tanaybhomia/YtPill/releases/latest)
-
 A lightweight **Firefox (Desktop & Android)** extension that adds a native-styled **YouTube Music** button to [Album of the Year](https://www.albumoftheyear.org/) album pages and opens the matched album directly.
 
 ## Install
