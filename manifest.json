@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "AOTY YT Music Pill",
-  "version": "1.1",
+  "name": "YouTube Music for AOTY",
+  "version": "1.2",
   "description": "Adds a native-feeling YouTube Music button to Album of the Year pages on desktop and Android.",
   "permissions": ["declarativeNetRequestWithHostAccess"],
   "host_permissions": ["*://music.youtube.com/*"],

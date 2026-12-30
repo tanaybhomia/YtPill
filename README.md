@@ -1,8 +1,4 @@
-# AOTY YT Music Pill
-
-<p align="left">
-  <img src="assets/icons/icon-128.png" alt="Extension icon" width="72" />
-</p>
+# <img src="assets/icons/icon-128.png" alt="YouTube Music for AOTY icon" width="36" align="center" /> YouTube Music for AOTY
 
 A lightweight **Firefox (Desktop & Android)** extension that adds a native-styled **YouTube Music** button to [Album of the Year](https://www.albumoftheyear.org/) album pages and opens the matched album directly.
 
